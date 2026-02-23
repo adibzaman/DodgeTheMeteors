@@ -1,2 +1,2 @@
 # DodgeTheMeteors
-# Testing a simple iphone app
+Testing a simple iphone app
